@@ -52,6 +52,17 @@ It focuses on creating, managing, and analyzing datasets through a series of han
 **Vicky**  
 *Aspiring Data Analyst skilled in Python, Pandas, NumPy, SQL, Power BI, and Tableau.*  
 📬 LinkedIn Profile- www.linkedin.com/in/vicky-kumar25
+ ## 🗂️ Repository Structure
+
+ python-data-handling/
+│
+├── assignment_final.ipynb
+├── data/
+│ ├── employee.csv
+│ ├── product.csv
+│ ├── sales.csv
+│
+└── README.md
 
 ---
 
